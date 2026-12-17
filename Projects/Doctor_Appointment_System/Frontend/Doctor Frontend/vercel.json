@@ -1,0 +1,13 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/backend/:path*",
+      "destination": "http://54.79.83.110:8089/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

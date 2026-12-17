@@ -1,0 +1,61 @@
+
+# ==================================
+# FRONTEND - React + Vite + TypeScript
+# ==================================
+
+# Dependencies
+Frontend/node_modules/
+
+# Build output
+Frontend/dist/
+Frontend/.vite/
+Frontend/coverage/
+
+# Frontend environment variables and secrets
+Frontend/.env
+Frontend/.env.*
+!Frontend/.env.example
+
+
+# ==================================
+# BACKEND - Java + Spring Boot + Maven
+# ==================================
+
+# Maven build output
+Backend/target/
+
+# Compiled Java files
+Backend/**/*.class
+Backend/**/*.jar
+Backend/**/*.war
+
+# Backend environment variables and secrets
+Backend/app.env
+Backend/.env
+Backend/.env.*
+!Backend/.env.example
+
+# Local configuration containing secrets
+Backend/**/application-local.properties
+Backend/**/application-secret.properties
+
+Backend/Doctor Backend/.env
+Backend/Doctor Backend/srczip.zip
+
+# ==================================
+# COMMON - IDE, LOGS AND OS FILES
+# ==================================
+
+# VS Code and IntelliJ
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
+logs/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
